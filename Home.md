@@ -117,3 +117,7 @@ machines. Also any machine with a c_double that is not 8-bytes will not
 work.
 
 [*] This can be changed by editing the "maxreg" value in widgets.f90
+
+### Note
+
+If you've been here before and wonder why all the history has gone, I screwed up the repository so badly I had to delete it and start over.
