@@ -14,6 +14,12 @@ reasons:
 The stack is of (at least in theory) unlimited size (there is probably
 a limit on the length of a TreeView in Gtk+).
 
+Screenshots
+-----------
+
+![Calculator with stack displayed](https://raw.github.com/jtappin/RPNcalc/master/rpncalc1.png)
+![Calculator with stack concealed](https://raw.github.com/jtappin/RPNcalc/master/rpncalc2.png)
+
 Usage
 -----
 
