@@ -42,7 +42,7 @@ entry box. If the entry box is empty, then they operate on the top 2
 elements of the stack.
 
 Operators may also be accessed by typing the operator into the entry
-window (N.B. The exponentiation operator is `^ rather than `**` for
+window (N.B. The exponentiation operator is `^` rather than `**` for
 convenience of implementation). The addition and subtraction operators
 will only work in this way if a sign would not be a valid part of a
 number where they are entered, notably `+` or `-` in an empty entry box
