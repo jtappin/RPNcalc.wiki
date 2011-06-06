@@ -17,6 +17,19 @@ a limit on the length of a TreeView in Gtk+).
 Usage
 -----
 
+###Invoking:
+
+On most Linux/Unix desktops, when installed a menu item to start the
+calculator will be added to the "Education" section of the start menu.
+
+rpncalc can also be started from the command line:
+
+    rpncalc [-o|-open|-c|-closed] [{-r|--restore} <file>]
+
+*  -o, --open: Start with the stack displays open (default)
+*  -c, --closed: Start with the stack displays closed
+*  -r, --restore: Restore the specified file.
+
 ### Entering values:
 
 Values can be entered either using the keypad, or by typing into the
