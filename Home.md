@@ -151,15 +151,30 @@ work.
 In the current version, there are 2 user-definable settings accessed
 through the `Edit` menu:
 
-* `Result Format`: Specify the format (using any Fortran formatting code
-valid for a `REAL` type) to use in the result box. Setting it to `*` or
-an empty string will use the default list-directed output (as will an
-invalid format).
+* `Result Format`: Specify the format  to use in the result box. You have the
+options to select one of the standard formats:
+    + "Fixed": A fixed number of decimal places (set in the precision spin box). The actual format used is "(F0.<n>)". WARNING: this may be a GNU extension.
+    + "Sci": Scientific format. Specify the number of decimals, and the width of the exponent in the spin boxes. The total width is calculated automatically.
+    + "Eng": Engineering format, similar to scientific, except that the exponent is always a multiple of 3.
+    + "Free": Use a list-directed write (the default).
+
+    + Alternatively you can type an explicit Fortran format statement into the combo box (with or without the enclosing parentheses). This may be any Fortran formatting code valid for a REAL type. Setting it to
+  "*" or an empty string will use the default list-directed output (as will an invalid format).
+
 * `Hold Entry Focus`: If this is enabled, then the input focus always
 snaps back to the entry window after any operation.
 
+### Accelerators
+
+The menu items have accelerators to save mouse clicking:
+
+* Save -- ctrl-s
+* Restore -- ctrl-o
+* Quit -- ctrl-q
+* Set Format -- ctrl-f
+* Help -- ctrl-h
+* About -- ctrl-a
+* About gtk-fortran -- ctrl-shift-a
+
 [*] This can be changed by editing the "maxreg" value in widgets.f90
 
-### Note
-
-If you've been here before and wonder why all the history has gone, I screwed up the repository so badly I had to delete it and start over.
