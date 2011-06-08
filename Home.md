@@ -17,8 +17,8 @@ a limit on the length of a TreeView in Gtk+).
 Screenshots
 -----------
 
-![Calculator with stack displayed](https://raw.github.com/jtappin/RPNcalc/master/rpncalc1.png)
-![Calculator with stack concealed](https://raw.github.com/jtappin/RPNcalc/master/rpncalc2.png)
+![Calculator with stack displayed](https://raw.github.com/jtappin/RPNcalc/master/screenshots/rpncalc1.png)
+![Calculator with stack concealed](https://raw.github.com/jtappin/RPNcalc/master/screenshots/rpncalc2.png)
 
 Usage
 -----
