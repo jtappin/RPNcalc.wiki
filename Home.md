@@ -30,7 +30,7 @@ calculator will be added to the "Education" section of the start menu.
 
 rpncalc can also be started from the command line:
 
-    rpncalc [-o|-open|-c|-closed] [{-r|--restore} <file>]
+    rpncalc [-o|--open|-c|--closed] [{-r|--restore} <file>]
 
 *  -o, --open: Start with the stack displays open (default)
 *  -c, --closed: Start with the stack displays closed
@@ -104,6 +104,13 @@ box.
 place.
 * The roll down button, moves the last element of the stack to the top
 and all others down one place.
+
+### Constants:
+
+There are a number of built in fundamental physics constants that are
+build in to the calculator, these can be entered from the `Phys`
+pull-down menu.
+
 
 ### Memory Registers:
 
