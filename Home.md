@@ -30,11 +30,17 @@ calculator will be added to the "Education" section of the start menu.
 
 rpncalc can also be started from the command line:
 
-    rpncalc [-o|--open|-c|--closed] [{-r|--restore} <file>]
+    rpncalc [-o|--open|-c|--closed] [{-r|--restore} <file>] [{-m|--registers} <number>] \
+       [-R|-D|-G|--degrees|--radians|--grads] [-h|--help]
 
 *  -o, --open: Start with the stack displays open (default)
 *  -c, --closed: Start with the stack displays closed
-*  -r, --restore: Restore the specified file.
+*  -r, --restore file: Load the stack and memory contents from the given file.
+* -m, --registers  number:  Set the number of memory registers to create. The default is 10.
+* -R, --radians: Set the trigonometry unit to radians.
+* -D, --degrees:  Set the trigonometry unit to degrees.
+* -G, --grads:  Set the trigonometry unit to grads (1/100 of a right angle).
+* -h, --help:  Print a help text and exit.
 
 ### Entering values:
 
@@ -114,7 +120,7 @@ pull-down menu.
 
 ### Memory Registers:
 
-The calculator also has 10[*] memory registers (numbered 0-9).
+The calculator also has 10 memory registers (numbered 0-9). This number can be altered on startup with the `-m` option. Memory registers can be added and removed in operation using the spin button below the registers display.
 
 These can be accessed in one of two ways:
 
@@ -137,8 +143,7 @@ The operations are:
 
 If the `Live stats` toggle is enabled, then a summary of the
 statistical properties of the contents of the stack is maintained in
-the `Statistics` tab of the display area. Clicking on a line of that
-display copies its value to the stack.
+the `Statistics` tab of the display area.  Values from the statistics can be copied to the stack by selecting the desired line then clicking the copy to stack button.
 
 ### Save & Restore:
 
@@ -168,8 +173,7 @@ options to select one of the standard formats:
     + Alternatively you can type an explicit Fortran format statement into the combo box (with or without the enclosing parentheses). This may be any Fortran formatting code valid for a REAL type. Setting it to
   "*" or an empty string will use the default list-directed output (as will an invalid format).
 
-* `Hold Entry Focus`: If this is enabled, then the input focus always
-snaps back to the entry window after any operation.
+* The HMS display can be toggled to DMS format.
 
 ### Accelerators
 
@@ -182,6 +186,4 @@ The menu items have accelerators to save mouse clicking:
 * Help -- ctrl-h
 * About -- ctrl-a
 * About gtk-fortran -- ctrl-shift-a
-
-[*] This can be changed by editing the "maxreg" value in widgets.f90
 
