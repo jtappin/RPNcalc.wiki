@@ -28,9 +28,9 @@ Usage
 On most Linux/Unix desktops, when installed a menu item to start the
 calculator will be added to the "Education" section of the start menu.
 
-rpncalc can also be started from the command line:
+RPNcalc can also be started from the command line:
 
-    rpncalc [-o|--open|-c|--closed] [{-r|--restore} <file>] [{-m|--registers} <number>] \
+    RPNcalc [-o|--open|-c|--closed] [{-r|--restore} <file>] [{-m|--registers} <number>] \
        [-R|-D|-G|--degrees|--radians|--grads] [-h|--help]
 
 *  -o, --open: Start with the stack displays open (default)
