@@ -13,4 +13,4 @@ CMake Error at CMakeLists.txt:80 (message):
   Gtk3Fortran Not found either, aborting
 ```
 
-I don't know why,could you give me some advice
+I don't know why,could you give me some advice.You know I have build the gtk-fortran well.But why not RPNcalc.
