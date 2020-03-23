@@ -23,7 +23,7 @@ Screenshots
 Usage
 -----
 
-###Invoking:
+### Invoking:
 
 On most Linux/Unix desktops, when installed a menu item to start the
 calculator will be added to the "Education" section of the start menu.
